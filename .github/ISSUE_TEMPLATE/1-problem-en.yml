@@ -1,0 +1,42 @@
+name: "Report a problem"
+description: "Something in the Robbeta app does not work."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Everybody can read this report. Leave out private details and photos."
+  - type: textarea
+    id: did
+    attributes:
+      label: "What did you do?"
+      description: "For example: I opened the Calendar tab and tapped a day."
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: "What happened?"
+      description: "Tell us what you saw, and what you wanted to see. You can add a picture of the screen."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Robbeta version"
+      description: "In the app: ⋮ → Settings → General, in the “What’s new” row."
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: "Android version"
+      description: "On your phone: Settings → About phone."
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: "Phone"
+      description: "For example: Google Pixel 9."
+    validations:
+      required: true

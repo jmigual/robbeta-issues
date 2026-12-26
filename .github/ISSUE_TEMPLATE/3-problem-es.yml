@@ -1,0 +1,42 @@
+name: "Informar de un problema (español)"
+description: "Algo de la app Robbeta no funciona."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Todo el mundo puede leer este informe. No pongas datos ni fotos privadas."
+  - type: textarea
+    id: did
+    attributes:
+      label: "¿Qué hiciste?"
+      description: "Por ejemplo: abrí la pestaña Calendario y toqué un día."
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: "¿Qué pasó?"
+      description: "Cuéntanos qué viste y qué esperabas ver. Puedes añadir una captura de pantalla."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Versión de Robbeta"
+      description: "En la app: ⋮ → Ajustes → General, en la fila «Novedades»."
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: "Versión de Android"
+      description: "En el móvil: Ajustes → Información del teléfono."
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: "Móvil"
+      description: "Por ejemplo: Google Pixel 9."
+    validations:
+      required: true

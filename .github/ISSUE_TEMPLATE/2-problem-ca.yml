@@ -1,0 +1,42 @@
+name: "Informa d’un problema (català)"
+description: "Alguna cosa de l’app Robbeta no funciona."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Tothom pot llegir aquest informe. No hi posis dades ni fotos privades."
+  - type: textarea
+    id: did
+    attributes:
+      label: "Què has fet?"
+      description: "Per exemple: he obert la pestanya Calendari i he tocat un dia."
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: "Què ha passat?"
+      description: "Explica què has vist i què esperaves veure. Hi pots afegir una captura de pantalla."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Versió de Robbeta"
+      description: "A l’app: ⋮ → Configuració → General, a la fila «Novetats»."
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: "Versió d’Android"
+      description: "Al mòbil: Configuració → Informació del telèfon."
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: "Mòbil"
+      description: "Per exemple: Google Pixel 9."
+    validations:
+      required: true

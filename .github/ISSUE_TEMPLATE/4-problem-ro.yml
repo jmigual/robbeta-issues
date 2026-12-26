@@ -1,0 +1,42 @@
+name: "Raportează o problemă (română)"
+description: "Ceva din aplicația Robbeta nu funcționează."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Oricine poate citi acest raport. Nu include date sau poze private."
+  - type: textarea
+    id: did
+    attributes:
+      label: "Ce ai făcut?"
+      description: "De exemplu: am deschis fila Calendar și am atins o zi."
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: "Ce s-a întâmplat?"
+      description: "Spune-ne ce ai văzut și ce voiai să vezi. Poți adăuga o captură de ecran."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Versiunea Robbeta"
+      description: "În aplicație: ⋮ → Setări → General, pe rândul „Noutăți”."
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: "Versiunea Android"
+      description: "Pe telefon: Setări → Despre telefon."
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: "Telefon"
+      description: "De exemplu: Google Pixel 9."
+    validations:
+      required: true
